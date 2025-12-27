@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SCS Builders LLC - Houston Roofing Experts",
+  "description": "A high-converting, phone-call-focused lead generation website for SCS Builders LLC, a premier roofing and construction company in Houston, TX.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
